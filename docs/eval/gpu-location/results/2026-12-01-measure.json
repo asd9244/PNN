@@ -1,0 +1,341 @@
+{
+  "photos": 11,
+  "evidence_requests": 12,
+  "solo_photo": [
+    {
+      "sec": 5.0,
+      "ok": true,
+      "count": 6
+    },
+    {
+      "sec": 3.1,
+      "ok": true,
+      "count": 4
+    },
+    {
+      "sec": 8.6,
+      "ok": true,
+      "count": 27
+    },
+    {
+      "sec": 8.0,
+      "ok": true,
+      "count": 24
+    },
+    {
+      "sec": 5.0,
+      "ok": true,
+      "count": 22
+    },
+    {
+      "sec": 3.4,
+      "ok": true,
+      "count": 4
+    },
+    {
+      "sec": 10.5,
+      "ok": true,
+      "count": 25
+    },
+    {
+      "sec": 15.8,
+      "ok": true,
+      "count": 0
+    },
+    {
+      "sec": 4.8,
+      "ok": true,
+      "count": 17
+    },
+    {
+      "sec": 7.0,
+      "ok": true,
+      "count": 6
+    },
+    {
+      "sec": 16.1,
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "solo_evidence": [
+    {
+      "sec": 14.8,
+      "ok": true,
+      "asked": 3,
+      "got": 3
+    },
+    {
+      "sec": 30.8,
+      "ok": true,
+      "asked": 6,
+      "got": 6
+    },
+    {
+      "sec": 15.9,
+      "ok": true,
+      "asked": 3,
+      "got": 3
+    },
+    {
+      "sec": 28.2,
+      "ok": true,
+      "asked": 5,
+      "got": 5
+    },
+    {
+      "sec": 22.8,
+      "ok": true,
+      "asked": 5,
+      "got": 5
+    },
+    {
+      "sec": 22.7,
+      "ok": true,
+      "asked": 3,
+      "got": 3
+    },
+    {
+      "sec": 24.1,
+      "ok": true,
+      "asked": 6,
+      "got": 6
+    },
+    {
+      "sec": 22.8,
+      "ok": true,
+      "asked": 5,
+      "got": 5
+    },
+    {
+      "sec": 17.8,
+      "ok": true,
+      "asked": 3,
+      "got": 3
+    },
+    {
+      "sec": 16.3,
+      "ok": true,
+      "asked": 3,
+      "got": 3
+    },
+    {
+      "sec": 25.9,
+      "ok": true,
+      "asked": 5,
+      "got": 5
+    },
+    {
+      "sec": 14.8,
+      "ok": true,
+      "asked": 3,
+      "got": 3
+    }
+  ],
+  "solo_recommend": [
+    {
+      "sec": 8.9,
+      "ok": true,
+      "got": 2
+    },
+    {
+      "sec": 11.4,
+      "ok": true,
+      "got": 2
+    },
+    {
+      "sec": 9.2,
+      "ok": false,
+      "got": 0
+    }
+  ],
+  "together": {
+    "photo_x2": [
+      [
+        {
+          "job": "사진1",
+          "sec": 6.7,
+          "ok": true,
+          "count": 6
+        },
+        {
+          "job": "사진2",
+          "sec": 3.7,
+          "ok": true,
+          "count": 4
+        }
+      ],
+      [
+        {
+          "job": "사진1",
+          "sec": 12.0,
+          "ok": true,
+          "count": 27
+        },
+        {
+          "job": "사진2",
+          "sec": 9.3,
+          "ok": true,
+          "count": 24
+        }
+      ]
+    ],
+    "evidence_x2": [
+      [
+        {
+          "job": "근거1",
+          "sec": 50.3,
+          "ok": true,
+          "asked": 3,
+          "got": 3
+        },
+        {
+          "job": "근거2",
+          "sec": 36.6,
+          "ok": true,
+          "asked": 6,
+          "got": 6
+        }
+      ],
+      [
+        {
+          "job": "근거1",
+          "sec": 14.9,
+          "ok": true,
+          "asked": 3,
+          "got": 3
+        },
+        {
+          "job": "근거2",
+          "sec": 40.3,
+          "ok": true,
+          "asked": 5,
+          "got": 5
+        }
+      ]
+    ],
+    "photo_x3": [
+      [
+        {
+          "job": "사진1",
+          "sec": 6.4,
+          "ok": true,
+          "count": 6
+        },
+        {
+          "job": "사진2",
+          "sec": 3.2,
+          "ok": true,
+          "count": 4
+        },
+        {
+          "job": "사진3",
+          "sec": 9.6,
+          "ok": true,
+          "count": 27
+        }
+      ],
+      [
+        {
+          "job": "사진1",
+          "sec": 13.2,
+          "ok": true,
+          "count": 24
+        },
+        {
+          "job": "사진2",
+          "sec": 7.3,
+          "ok": true,
+          "count": 22
+        },
+        {
+          "job": "사진3",
+          "sec": 8.2,
+          "ok": true,
+          "count": 4
+        }
+      ]
+    ],
+    "evidence_x3": [
+      [
+        {
+          "job": "근거1",
+          "sec": 13.6,
+          "ok": true,
+          "asked": 3,
+          "got": 3
+        },
+        {
+          "job": "근거2",
+          "sec": 42.1,
+          "ok": true,
+          "asked": 6,
+          "got": 6
+        },
+        {
+          "job": "근거3",
+          "sec": 57.0,
+          "ok": true,
+          "asked": 3,
+          "got": 3
+        }
+      ],
+      [
+        {
+          "job": "근거1",
+          "sec": 25.5,
+          "ok": true,
+          "asked": 5,
+          "got": 5
+        },
+        {
+          "job": "근거2",
+          "sec": 67.7,
+          "ok": true,
+          "asked": 5,
+          "got": 5
+        },
+        {
+          "job": "근거3",
+          "sec": 46.2,
+          "ok": true,
+          "asked": 3,
+          "got": 3
+        }
+      ]
+    ],
+    "photo_and_evidence": [
+      [
+        {
+          "job": "사진",
+          "sec": 18.1,
+          "ok": true,
+          "count": 6
+        },
+        {
+          "job": "근거",
+          "sec": 13.8,
+          "ok": true,
+          "asked": 3,
+          "got": 3
+        }
+      ],
+      [
+        {
+          "job": "사진",
+          "sec": 38.6,
+          "ok": true,
+          "count": 4
+        },
+        {
+          "job": "근거",
+          "sec": 37.7,
+          "ok": true,
+          "asked": 6,
+          "got": 6
+        }
+      ]
+    ]
+  },
+  "gpu_memory_max_mib": 10950
+}

@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-01",
+ "note": "정상 사진 = 정답이 있고 1단계(OCR)가 출력 상한 4096토큰에 닿지 않은 사진. 3단계는 지금 코드의 parse_nutrients",
+ "models": {
+  "qwen": {
+   "model": "qwen2.5:7b",
+   "summary": {
+    "photos": 9,
+    "found": 125,
+    "total": 136,
+    "amount_ok": 125,
+    "junk": 4
+   },
+   "photos": [
+    {
+     "photo": "170343522",
+     "label": "콜라겐(영어, 옆에 긴 글)",
+     "sec": 0.9,
+     "ocr_limit_hit": false,
+     "found": 5,
+     "total": 6,
+     "amount_ok": 5,
+     "junk": 0,
+     "missed": [
+      "Calories"
+     ]
+    },
+    {
+     "photo": "170344308",
+     "label": "D3·칼슘·마그네슘·아연(영어)",
+     "sec": 0.5,
+     "ocr_limit_hit": false,
+     "found": 4,
+     "total": 4,
+     "amount_ok": 4,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170345000",
+     "label": "종합비타민 2단 표(영어)",
+     "sec": 3.1,
+     "ocr_limit_hit": false,
+     "found": 26,
+     "total": 27,
+     "amount_ok": 26,
+     "junk": 0,
+     "missed": [
+      "Lycopene"
+     ]
+    },
+    {
+     "photo": "170345857",
+     "label": "종합비타민(영어)",
+     "sec": 4.9,
+     "ocr_limit_hit": false,
+     "found": 24,
+     "total": 24,
+     "amount_ok": 24,
+     "junk": 1,
+     "missed": []
+    },
+    {
+     "photo": "170346581",
+     "label": "종합비타민 점선 표(영어)",
+     "sec": 4.3,
+     "ocr_limit_hit": false,
+     "found": 23,
+     "total": 23,
+     "amount_ok": 23,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170347379",
+     "label": "알파GPC(영어)",
+     "sec": 0.7,
+     "ocr_limit_hit": false,
+     "found": 4,
+     "total": 4,
+     "amount_ok": 4,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170348290",
+     "label": "종합비타민(영어, 옆면 주소)",
+     "sec": 5.8,
+     "ocr_limit_hit": false,
+     "found": 23,
+     "total": 25,
+     "amount_ok": 23,
+     "junk": 1,
+     "missed": [
+      "Pantothenic Acid",
+      "Marigold extract"
+     ]
+    },
+    {
+     "photo": "170541031",
+     "label": "약 봉투 복약안내(한글)",
+     "sec": 1.3,
+     "ocr_limit_hit": true,
+     "found": null
+    },
+    {
+     "photo": "170542594",
+     "label": "건강기능식품(한글, 누운 사진)",
+     "sec": 1.6,
+     "ocr_limit_hit": false,
+     "found": 11,
+     "total": 17,
+     "amount_ok": 11,
+     "junk": 1,
+     "missed": [
+      "열량",
+      "탄수화물",
+      "단백질",
+      "지방",
+      "나트륨",
+      "아연"
+     ]
+    },
+    {
+     "photo": "170544283",
+     "label": "감기약 설명(한글, 누운 사진)",
+     "sec": 1.5,
+     "ocr_limit_hit": false,
+     "found": 5,
+     "total": 6,
+     "amount_ok": 5,
+     "junk": 1,
+     "missed": [
+      "덱스트로메토르판"
+     ]
+    },
+    {
+     "photo": "170546211",
+     "label": "진통제 설명(한글)",
+     "sec": 1.3,
+     "ocr_limit_hit": true,
+     "found": 0,
+     "total": 3,
+     "amount_ok": 0,
+     "junk": 0,
+     "missed": [
+      "클로르족사존",
+      "에텐자미드",
+      "카페인수화물"
+     ]
+    }
+   ]
+  },
+  "gemma": {
+   "model": "gemma4:e4b (생각 끔)",
+   "summary": {
+    "photos": 9,
+    "found": 133,
+    "total": 136,
+    "amount_ok": 133,
+    "junk": 2
+   },
+   "photos": [
+    {
+     "photo": "170343522",
+     "label": "콜라겐(영어, 옆에 긴 글)",
+     "sec": 6.0,
+     "ocr_limit_hit": false,
+     "found": 6,
+     "total": 6,
+     "amount_ok": 6,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170344308",
+     "label": "D3·칼슘·마그네슘·아연(영어)",
+     "sec": 1.0,
+     "ocr_limit_hit": false,
+     "found": 4,
+     "total": 4,
+     "amount_ok": 4,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170345000",
+     "label": "종합비타민 2단 표(영어)",
+     "sec": 2.4,
+     "ocr_limit_hit": false,
+     "found": 27,
+     "total": 27,
+     "amount_ok": 27,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170345857",
+     "label": "종합비타민(영어)",
+     "sec": 3.4,
+     "ocr_limit_hit": false,
+     "found": 24,
+     "total": 24,
+     "amount_ok": 24,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170346581",
+     "label": "종합비타민 점선 표(영어)",
+     "sec": 3.3,
+     "ocr_limit_hit": false,
+     "found": 22,
+     "total": 23,
+     "amount_ok": 22,
+     "junk": 0,
+     "missed": [
+      "Calories"
+     ]
+    },
+    {
+     "photo": "170347379",
+     "label": "알파GPC(영어)",
+     "sec": 0.6,
+     "ocr_limit_hit": false,
+     "found": 4,
+     "total": 4,
+     "amount_ok": 4,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170348290",
+     "label": "종합비타민(영어, 옆면 주소)",
+     "sec": 4.5,
+     "ocr_limit_hit": false,
+     "found": 24,
+     "total": 25,
+     "amount_ok": 24,
+     "junk": 1,
+     "missed": [
+      "Pantothenic Acid"
+     ]
+    },
+    {
+     "photo": "170541031",
+     "label": "약 봉투 복약안내(한글)",
+     "sec": 0.8,
+     "ocr_limit_hit": true,
+     "found": null
+    },
+    {
+     "photo": "170542594",
+     "label": "건강기능식품(한글, 누운 사진)",
+     "sec": 1.7,
+     "ocr_limit_hit": false,
+     "found": 16,
+     "total": 17,
+     "amount_ok": 16,
+     "junk": 1,
+     "missed": [
+      "아연"
+     ]
+    },
+    {
+     "photo": "170544283",
+     "label": "감기약 설명(한글, 누운 사진)",
+     "sec": 1.4,
+     "ocr_limit_hit": false,
+     "found": 6,
+     "total": 6,
+     "amount_ok": 6,
+     "junk": 0,
+     "missed": []
+    },
+    {
+     "photo": "170546211",
+     "label": "진통제 설명(한글)",
+     "sec": 2.5,
+     "ocr_limit_hit": true,
+     "found": 0,
+     "total": 3,
+     "amount_ok": 0,
+     "junk": 0,
+     "missed": [
+      "클로르족사존",
+      "에텐자미드",
+      "카페인수화물"
+     ]
+    }
+   ]
+  }
+ }
+}
